@@ -17,3 +17,8 @@ int main() {
 
     return 0;
 }
+
+//OUTPUT
+// Enter value of a: 5
+// Enter value of b: 9
+// 5 6 7 8 9 %    
